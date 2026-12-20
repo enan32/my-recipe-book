@@ -15,3 +15,9 @@
 3. Pour the batter into the pan.
 4. Cook for 2 minutes on each side.
 5. Serve with maple syrup.
+
+##Chocolate Variation
+Include half a cup of chocolate chips 
+
+##Instructions 
+Add them to the batter.
