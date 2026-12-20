@@ -13,7 +13,7 @@
 1. Mix all ingredients in a bowl.
 2. Heat a frying pan.
 3. Pour the batter into the pan.
-4. Cook for 2 minutes on each side.
+4. Cook for 3 minutes on each side.
 5. Serve with maple syrup.
 
 ##Chocolate Variation
